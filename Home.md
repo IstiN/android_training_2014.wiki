@@ -42,9 +42,9 @@ http://developer.android.com/intl/ru/training/basics/activity-lifecycle/index.ht
 * Когда фокус в EditText password кнопка на клавиатуре(справа внизу) должна быть "done" 
 * при нажатии action как на кнопку login 
 * В activity_main убрать LinearLayout 
-* Придумать проекты и ПРИСЛАТЬ!!! в формате 
+* Придумать проекты и ПРИСЛАТЬ!!! в формате:
 
-[ИМЯ] - [repository]: [Название] 
+> [ИМЯ] - [repository]: [Название] 
 
 * Сделать примеры с ListView и GridView + кастомные адаптеры(+кастом вью на доске) 
 * Сверстать экран меню в Google+, профиль вконтакте
