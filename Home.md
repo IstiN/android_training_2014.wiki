@@ -2,7 +2,8 @@
 
 # Проекты
 
-Ирина Монченко - https://github.com/MonchenkoID/Project_9_10_14 : Автоматизация соционического исследования
+* Ирина Монченко - https://github.com/MonchenkoID/Project_9_10_14 : Автоматизация соционического исследования
+* Коляго Артём - https://github.com/stakkato95 : Вело-гид
 
 # Репозитории
 1. Ломакин Всеволод - https://github.com/lomakin-vsevolod/android_training_2014
