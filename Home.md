@@ -53,6 +53,13 @@ http://developer.android.com/intl/ru/training/basics/activity-lifecycle/index.ht
 * Сделать примеры с ListView и GridView + кастомные адаптеры(+кастом вью на доске) 
 * Сверстать экран меню в Google+, профиль вконтакте
 
+## 3. HW:
+* Имитация загрузки данных(показать/спрятать прогрес)
+* Отобразить результат(пусто/ошибка/список)
+* Отобразить несколько типов вьюх
+* Посмотреть паттерн ViewHolder
+* Добавить кнопку при нажатии на которую будут добавляться айтемы в список
+
 https://www.dropbox.com/s/uc8ob0f3scnj8z4/device-2014-10-14-112537.png?dl=0
 
 https://www.dropbox.com/s/mg7onixgekteg7y/device-2014-10-14-112607.png?dl=0
