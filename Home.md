@@ -84,3 +84,5 @@ http://balsamiq.com/products/mockups/ - нарисовать экраны и п�
 * http://jennift.com/dpical.html - dpi calculator
 
 * https://appengine.google.com/
+
+* https://github.com/wrt-mobi/OReader-Android
