@@ -78,3 +78,7 @@ http://balsamiq.com/products/mockups/ - нарисовать экраны и п�
 * https://mint.splunk.com/
 
 * http://www.sourcetreeapp.com/
+
+* http://romannurik.github.io/AndroidAssetStudio/
+
+* http://jennift.com/dpical.html - dpi calculator
