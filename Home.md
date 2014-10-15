@@ -6,6 +6,7 @@
 * Коляго Артём - https://github.com/stakkato95 : Вело-гид
 * Буйко Григорий - https://github.com/green2005/epam_training : vkLite
 * Анатолий Яблонский - https://github.com/Anatoleq/Majordom : Majordom(Приложение для жителей многоквартирного дома и консьержей)
+* Дмитрий Слуцкий - https://github.com/DzmitrySlutskiy/training : VK client
 
 # Репозитории
 1. Ломакин Всеволод - https://github.com/lomakin-vsevolod/android_training_2014
