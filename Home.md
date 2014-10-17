@@ -1,4 +1,4 @@
-Количество занятий: 4
+Количество занятий: 5
 
 # Проекты
 
@@ -66,6 +66,12 @@ https://www.dropbox.com/s/uc8ob0f3scnj8z4/device-2014-10-14-112537.png?dl=0
 https://www.dropbox.com/s/mg7onixgekteg7y/device-2014-10-14-112607.png?dl=0
 
 http://balsamiq.com/products/mockups/ - нарисовать экраны и переходы + попробавать сверстать
+
+## 4. HW: 
+* Разобраться
+* Написать файловый DataSource(assets/raw/files on sdcard)
+* Написать JUnitTest для StringProcessor который будет использовать FileDataSource(assets)
+* Переписать HttpDataSource, чтобы он использовал HttpClient(или оставить как есть) но!!! с поддержкой POST, GET, PUT, DELETE запросов. Param для DataSource должен быть класс HttpRequestParam with all data.
 
 # LINKS
 
