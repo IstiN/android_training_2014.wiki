@@ -75,7 +75,7 @@ http://balsamiq.com/products/mockups/ - нарисовать экраны и п�
 
 ## 5. HW:
 * Wrapper над JSONArray - с имплементацией интерфейса List
-* Sample with Gson library
+* Sample with Gson library for Notes
 
 # LINKS
 
