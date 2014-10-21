@@ -77,6 +77,7 @@ http://balsamiq.com/products/mockups/ - нарисовать экраны и п�
 * Wrapper над JSONArray - с имплементацией интерфейса List
 * Sample with Gson library for Notes
 * NoteArrayProcessor привести к виду UserArrayProcessor
+* Parcelable sample
 
 
 # LINKS
