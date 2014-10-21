@@ -1,4 +1,4 @@
-Количество занятий: 5
+Количество занятий: 6
 
 # Проекты
 
@@ -72,6 +72,10 @@ http://balsamiq.com/products/mockups/ - нарисовать экраны и п�
 * Написать файловый DataSource(assets/raw/files on sdcard)
 * Написать JUnitTest для StringProcessor который будет использовать FileDataSource(assets)
 * Переписать HttpDataSource, чтобы он использовал HttpClient(или оставить как есть) но!!! с поддержкой POST, GET, PUT, DELETE запросов. Param для DataSource должен быть класс HttpRequestParam with all data.
+
+## 5. HW:
+* Wrapper над JSONArray - с имплементацией интерфейса List
+* Sample with Gson library
 
 # LINKS
 
