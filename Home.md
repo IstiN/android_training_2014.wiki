@@ -8,6 +8,7 @@
 * Анатолий Яблонский - https://github.com/Anatoleq/Majordom : Majordom(Приложение для жителей многоквартирного дома и консьержей)
 * Дмитрий Слуцкий - https://github.com/DzmitrySlutskiy/training : VK client
 * Vania Bakach - https://github.com/VLIK1234/TMDB : TMDB Client
+* Евгений Мешкин - https://github.com/EvgenMeshkin/test - WikipediaClient
 
 # Репозитории
 1. Ломакин Всеволод - https://github.com/lomakin-vsevolod/android_training_2014
@@ -78,6 +79,7 @@ http://balsamiq.com/products/mockups/ - нарисовать экраны и п�
 * Sample with Gson library for Notes
 * NoteArrayProcessor привести к виду UserArrayProcessor
 * Parcelable sample
+
 
 
 # LINKS
