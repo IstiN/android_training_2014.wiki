@@ -80,7 +80,9 @@ http://balsamiq.com/products/mockups/ - нарисовать экраны и п�
 * NoteArrayProcessor привести к виду UserArrayProcessor
 * Parcelable sample
 
-
+## 6. HW:
+* Своя реализация AsyncTask c теми методами что у меня
+* Сделать примеры Loaders(AsynctaskLoader) и почитать про LoaderManager
 
 # LINKS
 
