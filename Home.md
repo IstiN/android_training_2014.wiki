@@ -109,3 +109,5 @@ http://balsamiq.com/products/mockups/ - нарисовать экраны и п�
 * https://appengine.google.com/
 
 * https://github.com/wrt-mobi/OReader-Android
+
+* http://habrahabr.ru/post/241335/
