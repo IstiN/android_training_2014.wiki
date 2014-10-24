@@ -86,6 +86,10 @@ http://balsamiq.com/products/mockups/ - нарисовать экраны и п�
 
 ## 7. HW:
 * Чем отличается init от restart у LoaderManager
+* Написать пример для AsyncTaskLoader
+* Написать еще один тип выполнение в DataManager через лоадеры
+** CursorLoader, ContentProvider - Который с БД. 
+** Авторефреш лоадера когда добавляем что-то в базу через ContentProvider(Подсказка если правильно написан лоадер, то делается в одну строчку кода)
 
 
 # LINKS
