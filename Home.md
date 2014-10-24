@@ -1,4 +1,4 @@
-Количество занятий: 7
+Количество занятий: 8
 
 # Проекты
 
@@ -83,6 +83,10 @@ http://balsamiq.com/products/mockups/ - нарисовать экраны и п�
 ## 6. HW:
 * Своя реализация AsyncTask c теми методами что у меня
 * Сделать примеры Loaders(AsynctaskLoader) и почитать про LoaderManager
+
+## 7. HW:
+* Чем отличается init от restart у LoaderManager
+
 
 # LINKS
 
