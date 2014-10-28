@@ -9,6 +9,7 @@
 * Дмитрий Слуцкий - https://github.com/DzmitrySlutskiy/training : VK client
 * Vania Bakach - https://github.com/VLIK1234/TMDB : TMDB Client
 * Евгений Мешкин - https://github.com/EvgenMeshkin/test - WikipediaClient
+* Добренко Павел - https://github.com/kotmatpockuh/atom_tweet: twitterClient
 
 # Репозитории
 1. Ломакин Всеволод - https://github.com/lomakin-vsevolod/android_training_2014
