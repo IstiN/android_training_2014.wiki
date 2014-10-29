@@ -10,6 +10,7 @@
 * Vania Bakach - https://github.com/VLIK1234/TMDB : TMDB Client
 * Евгений Мешкин - https://github.com/EvgenMeshkin/test - WikipediaClient
 * Добренко Павел - https://github.com/kotmatpockuh/atom_tweet: twitterClient
+* Ломакин Всеволод - https://github.com/lomakin-vsevolod/Gaming-Assistant : Gaming Assistant
 
 # Репозитории
 1. Ломакин Всеволод - https://github.com/lomakin-vsevolod/android_training_2014
