@@ -125,3 +125,5 @@ HW*:
 * https://github.com/wrt-mobi/OReader-Android
 
 * http://habrahabr.ru/post/241335/
+
+* http://android-developers.blogspot.com/2014/10/material-design-on-android-checklist.html
