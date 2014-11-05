@@ -142,6 +142,10 @@ HW*:
 * http://android-developers.blogspot.com/2014/10/material-design-on-android-checklist.html
 
 * http://tools.android.com/tech-docs/new-build-system/user-guide#TOC-Signing-Configurations
+
 Social 
 
 * http://vk.com/dev
+
+4fun
+* http://www.rabotka.ru/corporate_culture/st3.php
