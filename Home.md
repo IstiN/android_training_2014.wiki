@@ -1,4 +1,4 @@
-Количество занятий: 10
+Количество занятий: 11
 
 # Проекты
 
@@ -154,6 +154,8 @@ HW*:
 * http://android-developers.blogspot.com/2014/10/material-design-on-android-checklist.html
 
 * http://tools.android.com/tech-docs/new-build-system/user-guide#TOC-Signing-Configurations
+
+* http://www.enterra.ru/blog/android_issues_with_sqlite/
 
 Social 
 
