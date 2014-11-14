@@ -1,4 +1,4 @@
-Количество занятий: 11
+Количество занятий: 12
 
 # Проекты
 
@@ -169,6 +169,8 @@ HW*:
 * http://tools.android.com/tech-docs/new-build-system/user-guide#TOC-Signing-Configurations
 
 * http://www.enterra.ru/blog/android_issues_with_sqlite/
+
+* https://github.com/a85/POSTMan-Chrome-Extension/wiki - POST MAN
 
 Social 
 
