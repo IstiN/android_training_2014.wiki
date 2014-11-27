@@ -135,6 +135,12 @@ HW*:
 ## 10.1. HW:
 ** Расширить функционал до мини ImageLoader(устранить TODO)
 
+# 11 HW:
+
+* https://www.youtube.com/watch?v=xHXn3Kg2IQE
+* https://dl.google.com/googleio/2010/android-developing-RESTful-android-apps.pdf
+* http://habrahabr.ru/post/240543/
+
 # LINKS
 
 * http://www.google.com/design/
