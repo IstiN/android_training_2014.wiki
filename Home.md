@@ -6,7 +6,7 @@
 * Коляго Артём - https://github.com/stakkato95 : Вело-гид
 * Буйко Григорий - https://github.com/green2005/epam_training : vkLite
 * Анатолий Яблонский - https://github.com/Anatoleq/Majordom : Majordom(Приложение для жителей многоквартирного дома и консьержей)
-* Дмитрий Слуцкий - https://github.com/DzmitrySlutskiy/training : VK client
+* Дмитрий Слуцкий - https://github.com/DzmitrySlutskiy/VKClient : VK client
 * Vania Bakach - https://github.com/VLIK1234/TMDB : TMDB Client
 * Евгений Мешкин - https://github.com/EvgenMeshkin/test - WikipediaClient
 * Добренко Павел - https://github.com/kotmatpockuh/atom_tweet: twitterClient
