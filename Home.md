@@ -1,4 +1,4 @@
-Количество занятий: 13
+Количество занятий: 14
 
 # Проекты
 
@@ -140,6 +140,18 @@ HW*:
 * https://www.youtube.com/watch?v=xHXn3Kg2IQE
 * https://dl.google.com/googleio/2010/android-developing-RESTful-android-apps.pdf
 * http://habrahabr.ru/post/240543/
+
+# 11 HW:
+
+* https://www.youtube.com/watch?v=xHXn3Kg2IQE
+* https://dl.google.com/googleio/2010/android-developing-RESTful-android-apps.pdf
+* http://habrahabr.ru/post/240543/
+
+# 12 HW:
+
+* реализовать файловый кэш для ImageLoader который будет работать корректно
+** реализовать LRUFileCache
+** annotations and reflections
 
 # LINKS
 
