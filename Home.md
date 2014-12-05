@@ -153,6 +153,13 @@ HW*:
 ** реализовать LRUFileCache
 ** annotations and reflections
 
+# 13 HW:
+
+* ImageLoader
+** реализовать concurrencyy
+
+
+
 # LINKS
 
 * http://www.google.com/design/
