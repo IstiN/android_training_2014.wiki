@@ -158,6 +158,10 @@ HW*:
 * ImageLoader
 ** реализовать concurrencyy
 
+# 13 HW:
+
+* ImageLoader - разобраться
+** lazy loader with configurations...
 
 
 # LINKS
