@@ -1,4 +1,4 @@
-Количество занятий: 16
+Количество занятий: 17
 
 # Проекты
 
@@ -158,7 +158,7 @@ HW*:
 * ImageLoader
 ** реализовать concurrencyy
 
-# 13 HW:
+# 14 HW:
 
 * ImageLoader - разобраться
 ** lazy loader with configurations...
