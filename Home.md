@@ -164,6 +164,17 @@ HW*:
 ** lazy loader with configurations...
 
 
+# 15 HW:
+
+* Ревью, сравнение
+
+* https://github.com/IstiN/OrmBenchmark.git
+* оригинал https://github.com/Sebbia/OrmBenchmark
+* +статья http://habrahabr.ru/company/sebbia/blog/245299/
+
+** Пробуем писать свой ORM
+
+
 # LINKS
 
 * http://www.google.com/design/
