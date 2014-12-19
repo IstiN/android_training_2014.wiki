@@ -178,6 +178,14 @@ HW*:
 
 * сделать так, чтобы ImageLoader, pagination, авторизация работало на 2.3.х Андроид также как на 4.х
 
+# 17 HW:
+
+* draw9patch - http://habrahabr.ru/post/113623/, http://habrahabr.ru/company/alee/blog/136667/
+* прибить поток
+* как узнать какое приложение вызвало сервис?
+* //BroadcastReceiver / local BroadcastReceiver
+* //Singleton/bus messaging
+
 # LINKS
 
 * http://www.google.com/design/
