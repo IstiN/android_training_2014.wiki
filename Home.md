@@ -186,6 +186,11 @@ HW*:
 * //BroadcastReceiver / local BroadcastReceiver
 * //Singleton/bus messaging
 
+
+# 18 HW:
+
+* recycler view (compile 'com.android.support:recyclerview-v7:21.0.0')
+
 # LINKS
 
 * http://www.google.com/design/
@@ -230,3 +235,5 @@ Social
 
 4fun
 * http://www.rabotka.ru/corporate_culture/st3.php
+
+* https://developer.android.com/intl/ru/training/material/lists-cards.html
