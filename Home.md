@@ -8,7 +8,7 @@
 * Анатолий Яблонский - https://github.com/Anatoleq/Majordom : Majordom(Приложение для жителей многоквартирного дома и консьержей)
 * Дмитрий Слуцкий - https://github.com/DzmitrySlutskiy/VKClient : VK client
 * Vania Bakach - https://github.com/VLIK1234/TMDB : TMDB Client
-* Евгений Мешкин - https://github.com/EvgenMeshkin/test - WikipediaClient
+* Евгений Мешкин - https://github.com/EvgenMeshkin/Wikipedia - WikipediaClient
 * Добренко Павел - https://github.com/kotmatpockuh/atom_tweet: twitterClient
 * Ломакин Всеволод - https://github.com/lomakin-vsevolod/Gaming-Assistant : Gaming Assistant
 * Елена Станчиц - https://github.com/AlenaStan/Project VKClient
