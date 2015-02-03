@@ -6,7 +6,7 @@
 * Ivan Bakach - https://github.com/VLIK1234/TMDB : TMDB Client
 * Iryna Monchenko : Ирина Монченко - https://github.com/MonchenkoID/Project_9_10_14 : Автоматизация соционического исследования
 * Artsiom Kaliaha : Коляго Артём - https://github.com/stakkato95 : Vk Client
-* Буйко Григорий - https://github.com/green2005/epam_training : vkLite
+* Ryhor Buiko : Буйко Григорий - https://github.com/green2005/epam_training : vkLite
 
 # Проекты
 * Ломакин Всеволод - https://github.com/lomakin-vsevolod/Gaming-Assistant : Gaming Assistant
