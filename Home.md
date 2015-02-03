@@ -1,16 +1,17 @@
 Количество занятий: 25
 
-# Проекты
-
-* Ирина Монченко - https://github.com/MonchenkoID/Project_9_10_14 : Автоматизация соционического исследования
-* Коляго Артём - https://github.com/stakkato95 : Вело-гид
+# Будут защищать:
+* Dzmitry Slutski : Дмитрий Слуцкий - https://github.com/DzmitrySlutskiy/VKClient : VK client
+* Yauheni Meshkin : Евгений Мешкин - https://github.com/EvgenMeshkin/Wikipedia - WikipediaClient
+* Ivan Bakach - https://github.com/VLIK1234/TMDB : TMDB Client
+* Iryna Monchenko : Ирина Монченко - https://github.com/MonchenkoID/Project_9_10_14 : Автоматизация соционического исследования
+* Artsiom Kaliaha : Коляго Артём - https://github.com/stakkato95 : Vk Client
 * Буйко Григорий - https://github.com/green2005/epam_training : vkLite
-* Анатолий Яблонский - https://github.com/Anatoleq/Majordom : Majordom(Приложение для жителей многоквартирного дома и консьержей)
-* Дмитрий Слуцкий - https://github.com/DzmitrySlutskiy/VKClient : VK client
-* Vania Bakach - https://github.com/VLIK1234/TMDB : TMDB Client
-* Евгений Мешкин - https://github.com/EvgenMeshkin/Wikipedia - WikipediaClient
-* Добренко Павел - https://github.com/kotmatpockuh/atom_tweet: twitterClient
+
+# Проекты
 * Ломакин Всеволод - https://github.com/lomakin-vsevolod/Gaming-Assistant : Gaming Assistant
+* Анатолий Яблонский - https://github.com/Anatoleq/Majordom : Majordom(Приложение для жителей многоквартирного дома и консьержей)
+* Добренко Павел - https://github.com/kotmatpockuh/atom_tweet: twitterClient
 * Елена Станчиц - https://github.com/AlenaStan/Project VKClient
 
 # Репозитории
