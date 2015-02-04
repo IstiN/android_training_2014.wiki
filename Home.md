@@ -7,12 +7,13 @@
 * Iryna Monchenko : Ирина Монченко - https://github.com/MonchenkoID/Project_9_10_14 : Автоматизация соционического исследования
 * Artsiom Kaliaha : Коляго Артём - https://github.com/stakkato95 : Vk Client
 * Ryhor Buiko : Буйко Григорий - https://github.com/green2005/epam_training : vkLite
+* Alena Stanchyts - Елена Станчиц - https://github.com/AlenaStan/Project VKClient
+* Anatoly Yablonski - Анатолий Яблонский - https://github.com/Anatoleq/Majordom : Majordom(Приложение для жителей многоквартирного дома и консьержей)
+* Lomakin Vsevolod - Ломакин Всеволод - https://github.com/lomakin-vsevolod/Gaming-Assistant : Gaming Assistant
 
 # Проекты
-* Ломакин Всеволод - https://github.com/lomakin-vsevolod/Gaming-Assistant : Gaming Assistant
-* Анатолий Яблонский - https://github.com/Anatoleq/Majordom : Majordom(Приложение для жителей многоквартирного дома и консьержей)
 * Добренко Павел - https://github.com/kotmatpockuh/atom_tweet: twitterClient
-* Елена Станчиц - https://github.com/AlenaStan/Project VKClient
+
 
 # Репозитории
 1. Ломакин Всеволод - https://github.com/lomakin-vsevolod/android_training_2014
