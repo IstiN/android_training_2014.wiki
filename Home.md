@@ -8,7 +8,7 @@
 * Artsiom Kaliaha : Коляго Артём - https://github.com/stakkato95 : Vk Client
 * Ryhor Buiko : Буйко Григорий - https://github.com/green2005/epam_training : vkLite
 * Alena Stanchyts - Елена Станчиц - https://github.com/AlenaStan/Project VKClient
-* Anatoly Yablonski - Анатолий Яблонский - https://github.com/Anatoleq/Majordom : Majordom(Приложение для жителей многоквартирного дома и консьержей)
+* Anatol Yablonski - Анатолий Яблонский - https://github.com/Anatoleq/Majordom : Majordom(Приложение для жителей многоквартирного дома и консьержей)
 * Lomakin Vsevolod - Ломакин Всеволод - https://github.com/lomakin-vsevolod/Gaming-Assistant : Gaming Assistant
 
 # Проекты
